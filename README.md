@@ -1,8 +1,12 @@
-# Hi, I'm Amit-Bar
-Computer Science student at Ben-Gurion University.
+# Hi, I'm Amit
+Second-year Computer Science student at Ben-Gurion University.
 
-**Languages:** Java, C++
-**Tools:** Linux, Docker, Git, Make
-**Currently building:** a small system simulation in Python
-**Contact:** www.linkedin.com/in/amit-bar-7812a2459
+**Languages:** Java, C++, Python (basic)
 
+**Tools:** Linux, Docker, Maven, Make
+
+**Coursework projects (private repositories):**
+- Multithreaded neural network engine in Java, with a custom thread pool
+- GPU memory management simulator in C++
+
+**Contact:** [LinkedIn](https://www.linkedin.com/in/amit-bar-7812a2459)
